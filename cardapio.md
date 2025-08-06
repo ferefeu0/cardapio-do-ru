@@ -5,16 +5,16 @@
 - 
 
 ## Terça
-- 
+- Strogonoff de frango
 
 ## Quarta
-- 
+- Maria Izabel
 
 ## Quinta
-- 
+- Feijoada
 
 ## Sexta
-- 
+- Carne ao sugo
 
 ## Sábado
-- 
+- Bolonhesa
